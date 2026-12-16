@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Licht</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Licht</h1>
+    <div id="rooms"></div>
+  </main>
+
+  <template id="tile-template">
+    <article class="tile">
+      <button type="button" class="tile-toggle">
+        <span class="tile-name"></span>
+        <span class="tile-state"></span>
+        <span class="tile-value"></span>
+      </button>
+      <input type="range" class="tile-slider" min="0" max="100" step="1">
+    </article>
+  </template>
+</body>
+</html>
